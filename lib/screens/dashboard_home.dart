@@ -1,20 +1,21 @@
 part of 'dashboard_screen.dart';
 
 /// CLASSIC phone Dashboard (Hanna POS wala): upar salaam + dukaan + aaj ki sale / lene / dene ek card mein, search,
-/// bara "Naya Bill" button, 9 fauri kaam aur baqi sab "Mazeed" mein. Rang palette se — har scheme, Light / Dark.
+/// bara "Naya Bill" button, 12 fauri kaam aur baqi sab "Mazeed" mein. Rang palette se — har scheme, Light / Dark.
 extension _DashboardHome on _DashboardScreenState {
   // Grid mein ye (is tarteeb se); jo is user / karobar ke liye na ho wo khud nikal jata hai.
   static const _primary = <String>[
     'Routes & Shops', 'Orders', 'Vans', //
-    'Payment\nReceived', 'Payment\nMade', 'Customers &\nSuppliers', //
-    'Bottles & Rates', 'Schemes', 'Agency Report', //
+    'Collection', 'Payment\nReceived', 'Payment\nMade', //
+    'Customers &\nSuppliers', 'Daily Report', 'Daily Bills', //
+    'Items', 'Low Stock', 'Bottles & Rates', 'Schemes', 'Chillers', // 12 tak; salesman ko reports / Daily Bills nahi dikhte
   ];
-  static const _inHero = {'Shop Bill', 'Purchase'};
+  static const _inHero = {'Sale', 'Purchase'};
 
   Widget _homeBody(AppPalette p, MediaQueryData mq) {
     final all = _quickActions(p);
     final byName = {for (final a in all) a.en: a};
-    final primary = [for (final n in _primary) if (byName[n] != null) byName[n]!];
+    final primary = [for (final n in _primary) if (byName[n] != null) byName[n]!].take(12).toList();
     final more = [for (final a in all) if (!_inHero.contains(a.en) && !primary.contains(a)) a];
     final cols = mq.size.width >= 600 ? 4 : 3;
     final page = RefreshIndicator(
@@ -438,12 +439,12 @@ extension _DashboardHome on _DashboardScreenState {
                 width: 44,
                 height: 44,
                 decoration: BoxDecoration(color: chip, borderRadius: BorderRadius.circular(14)),
-                child: Icon(Icons.receipt_long, color: chipFg, size: 22),
+                child: Icon(Icons.shopping_cart_outlined, color: chipFg, size: 22),
               ),
               const SizedBox(width: 14),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(Loc.t('Shop Bill', 'دکان کا بل'),
+                  Text(Loc.t('Sale', 'سیل'),
                       style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: fg)),
                   const SizedBox(height: 2),
                   Text(Loc.t('Long press: counter sale', 'دیر تک دبائیں: کاؤنٹر سیل'),

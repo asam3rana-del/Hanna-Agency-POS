@@ -4,6 +4,13 @@ Cola / bottle agency (distribution) ka software: Android + Windows. Hanna Softwa
 Android `com.hannasolutions.agency`, Windows data `%APPDATA%\Hanna Solutions\Hanna Agency`, installer `HannaAgency-Setup.exe` (apna AppId).
 Code wahi jo Hanna Business ka "Cola / Bottle Agency" hai; yahan `AppInfo.onlyBusiness = 'agency'` se sirf yahi karobar khulta hai.
 
+## Sale, Collection, Daily Report, Ledger
+- **Sale** (`bt_bill_screen.dart`): dukandar ka naam likhein; naya ho to sale ke saath hi dukan ban jati hai. Order sirf **Orders** tile se.
+- **Salesman**: gaari load ya route ke form mein **+ Add Salesman** (naam, phone); X se list se hat jata hai (purana hisaab rehta hai). Malik / manager khud list mein nahi aate, un ki apni sale report mein "Office".
+- **Collection** (`bt_collect_screen.dart`): Late / Aaj / Aane wali / Bina tareekh. Due date bill se; "naya din" = `due_followups` ka wada. Thori wasooli par baqi ki tareekh khud aage (`PaymentRepository._renewDueDates`).
+- **Daily Report** (`bt_day_screen.dart`, sirf admin / manager; bachat sirf admin): `AgencyRepository.day()`, raqam cash book ki asal rows se.
+- **Ledger** (`party_ledger_screen.dart`): Party Details se, har line ke baad ka baqaya, muddat aur PDF.
+
 ## Dashboard aur rang
 - Settings › Appearance: 7 rang (`ThemeManager.schemes` + `ice`), Light / Dark, aur Dashboard **Classic** (`dashboard_home.dart`, phone par default) ya **New**. Sab sirf us device par.
 

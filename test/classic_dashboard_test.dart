@@ -147,7 +147,10 @@ void main() {
       await t.pump();
       expect(find.text('Rs 7,200'), findsOneWidget);
       if (!ur) {
-        await t.ensureVisible(find.text('More'));
+        for (final x in ['Collection', 'Daily Report', 'Daily Bills', 'Items', 'Low Stock']) {
+          expect(find.descendant(of: find.byType(GridView), matching: find.text(x, skipOffstage: false), skipOffstage: false), findsOneWidget, reason: x);
+        }
+        await t.scrollUntilVisible(find.text('More'), 200, scrollable: find.byType(Scrollable).first);
         await settle();
         await t.tap(find.text('More'));
         await settle();
@@ -158,14 +161,15 @@ void main() {
         await settle();
         await t.drag(find.byType(ListView).first, const Offset(0, 600));
         await settle();
-        await t.tap(find.text('Shop Bill'));
+        await t.tap(find.text('Sale'));
         await settle();
         expect(find.byType(BtBillScreen), findsOneWidget);
         // Salesman: Purchase button nahi, bill button hai.
         Session.role = 'cashier';
         await show(const DashboardScreen());
         expect(find.text('Purchase'), findsNothing);
-        expect(find.text('Shop Bill'), findsOneWidget);
+        expect(find.text('Daily Bills'), findsNothing);
+        expect(find.text('Sale'), findsOneWidget);
         Session.role = 'admin';
         // Settings se rang aur design badalna.
         await show(const SettingsScreen());

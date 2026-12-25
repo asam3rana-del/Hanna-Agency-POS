@@ -1,50 +1,38 @@
 <svg width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Hanna Agency icon" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.75">
-      <stop offset="0" stop-color="#1B6D8E"/>
-      <stop offset="0.6" stop-color="#0B3A52"/>
-      <stop offset="1" stop-color="#041521"/>
-    </radialGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FBE7A6"/>
-      <stop offset="0.45" stop-color="#E1B45A"/>
-      <stop offset="0.75" stop-color="#B98632"/>
-      <stop offset="1" stop-color="#F3D58C"/>
-    </linearGradient>
-    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FCEBB3"/>
-      <stop offset="0.5" stop-color="#DDAE52"/>
-      <stop offset="1" stop-color="#A9772A"/>
-    </linearGradient>
-    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFBF7"/>
-      <stop offset="1" stop-color="#F1DCD3"/>
-    </linearGradient>
-    <linearGradient id="rice" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFE09A"/>
-      <stop offset="1" stop-color="#E8962B"/>
-    </linearGradient>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
-      <feOffset dy="5"/>
-      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
-      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.75"><stop offset="0" stop-color="#E0313A"/><stop offset="0.6" stop-color="#A30F1C"/><stop offset="1" stop-color="#4A040B"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE7A6"/><stop offset="0.45" stop-color="#E1B45A"/><stop offset="0.75" stop-color="#B98632"/><stop offset="1" stop-color="#F3D58C"/></linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCEBB3"/><stop offset="0.5" stop-color="#DDAE52"/><stop offset="1" stop-color="#A9772A"/></linearGradient>
+    <linearGradient id="liq" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2A0D06"/><stop offset="0.45" stop-color="#6B2A12"/><stop offset="1" stop-color="#2A0D06"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE09A"/><stop offset="1" stop-color="#D99A2B"/></linearGradient>
+    <clipPath id="b"><path d="M241 150 H271 V166 C271 190 304 200 304 240 V262 C304 268 299 271 299 276 C299 281 304 284 304 290 V340 C304 346 299 349 299 354 C299 359 304 362 304 368 V378 A18 18 0 0 1 286 396 H278 C274 388 270 388 266 396 H246 C242 388 238 388 234 396 H226 A18 18 0 0 1 208 378 V368 C208 362 213 359 213 354 C213 349 208 346 208 340 V290 C208 284 213 281 213 276 C213 271 208 268 208 262 V240 C208 200 241 190 241 166 Z"/></clipPath>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <g transform="translate(256 256) scale(0.74) translate(-256 -256)">
   <!-- patli gold ring -->
   <circle cx="256" cy="256" r="222" fill="none" stroke="url(#gold)" stroke-width="5"/>
   <!-- gold H sutoon -->
   <g filter="url(#soft)">
-    <rect x="136" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/>
-    <rect x="316" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/>
+    <rect x="124" y="124" width="58" height="264" rx="29" fill="url(#goldV)"/>
+    <rect x="330" y="124" width="58" height="264" rx="29" fill="url(#goldV)"/>
   </g>
-  <!-- beech mein bottle: dhakkan, gardan, jism, label -->
-  <g filter="url(#soft)">
-    <path d="M244 192 H268 V214 C268 228 288 236 288 262 V322 A14 14 0 0 1 274 336 H238 A14 14 0 0 1 224 322 V262 C224 236 244 228 244 214 Z" fill="url(#cream)"/>
-    <rect x="240" y="172" width="32" height="18" rx="5" fill="url(#rice)"/>
+  <!-- 1.5 litre ki cola bottle: jism, cola, label, chamak, dhakkan -->
+  <path d="M241 150 H271 V166 C271 190 304 200 304 240 V262 C304 268 299 271 299 276 C299 281 304 284 304 290 V340 C304 346 299 349 299 354 C299 359 304 362 304 368 V378 A18 18 0 0 1 286 396 H278 C274 388 270 388 266 396 H246 C242 388 238 388 234 396 H226 A18 18 0 0 1 208 378 V368 C208 362 213 359 213 354 C213 349 208 346 208 340 V290 C208 284 213 281 213 276 C213 271 208 268 208 262 V240 C208 200 241 190 241 166 Z" fill="#FFFFFF" filter="url(#soft)"/>
+  <g clip-path="url(#b)">
+    <rect x="200" y="140" width="112" height="60" fill="#FFF4EC"/>
+    <rect x="200" y="196" width="112" height="204" fill="url(#liq)"/>
+    <ellipse cx="256" cy="196" rx="52" ry="7" fill="#8A4420"/>
+    <rect x="200" y="238" width="112" height="100" fill="#FFF7EA"/>
+    <path d="M238 262 V314 M274 262 V314 M238 288 H274" stroke="#B5121F" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <rect x="200" y="238" width="112" height="5" fill="#F3D58C"/>
+    <rect x="200" y="333" width="112" height="5" fill="#F3D58C"/>
+    <path d="M222 214 V384" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="272" cy="222" r="4.5" fill="#FFFFFF" fill-opacity="0.65"/>
+    <circle cx="284" cy="360" r="4" fill="#FFFFFF" fill-opacity="0.55"/>
+    <circle cx="264" cy="372" r="3" fill="#FFFFFF" fill-opacity="0.55"/>
   </g>
-  <rect x="224" y="268" width="64" height="36" fill="#0E7FA6"/>
-  <path d="M224 292 C240 280 254 300 288 282" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M241 150 H271 V166 C271 190 304 200 304 240 V262 C304 268 299 271 299 276 C299 281 304 284 304 290 V340 C304 346 299 349 299 354 C299 359 304 362 304 368 V378 A18 18 0 0 1 286 396 H278 C274 388 270 388 266 396 H246 C242 388 238 388 234 396 H226 A18 18 0 0 1 208 378 V368 C208 362 213 359 213 354 C213 349 208 346 208 340 V290 C208 284 213 281 213 276 C213 271 208 268 208 262 V240 C208 200 241 190 241 166 Z" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="235" y="118" width="42" height="27" rx="7" fill="url(#cap)"/>
+  <rect x="237" y="146" width="38" height="6" rx="3" fill="#FFFFFF"/>
   </g>
 </svg>
