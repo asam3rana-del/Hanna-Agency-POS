@@ -430,7 +430,7 @@ extension _DashboardHome on _DashboardScreenState {
         child: InkWell(
           borderRadius: BorderRadius.circular(20),
           onTap: () => _push(const BtBillScreen()),
-          onLongPress: () => _push(const SaleScreen()),
+          onLongPress: () => _push(Session.isAdminOrManager ? const SaleScreen() : const BtBillScreen()),
           child: Container(
             constraints: const BoxConstraints(minHeight: 70),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),

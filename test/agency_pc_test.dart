@@ -93,7 +93,7 @@ void main() {
     await show('day', const BtDayScreen(), 'bt_day');
     await show('settings', const SettingsScreen(), 'settings');
     await t.scrollUntilVisible(find.text('Shop Information'), 200, scrollable: find.descendant(of: find.byType(SettingsScreen), matching: find.byType(Scrollable)).first);
-    expect(t.getTopLeft(find.text('Shop Information')).dx, lessThan(t.getTopLeft(find.text('My Login')).dx)); // do column
+    expect(t.getTopLeft(find.text('Shop Information')).dx, lessThan(t.getTopLeft(find.text(Business.fixed ? 'My Login' : 'Login Method')).dx)); // do column
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(minutes: 1));
   });
