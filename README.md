@@ -4,6 +4,9 @@ Cola / bottle agency (distribution) ka software: Android + Windows. Hanna Softwa
 Android `com.hannasolutions.agency`, Windows data `%APPDATA%\Hanna Solutions\Hanna Agency`, installer `HannaAgency-Setup.exe` (apna AppId).
 Code wahi jo Hanna Business ka "Cola / Bottle Agency" hai; yahan `AppInfo.onlyBusiness = 'agency'` se sirf yahi karobar khulta hai.
 
+## Dashboard aur rang
+- Settings › Appearance: 7 rang (`ThemeManager.schemes` + `ice`), Light / Dark, aur Dashboard **Classic** (`dashboard_home.dart`, phone par default) ya **New**. Sab sirf us device par.
+
 ## Agency modules
 - `lib/models/agency.dart` (scheme ka hisaab, record), `lib/db/agency_repository.dart` (bill, gaari, wasooli, claim), `lib/screens/bt_*.dart`, `lib/widgets/bt_ui.dart`.
 - Har record `app_settings` ki ek row `bt:<qism>:<id>` (JSON): cloud sync aur backup khud. Item ka `searchTag`: `bt|brand|flavour|size`.
