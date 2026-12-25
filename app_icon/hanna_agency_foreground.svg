@@ -1,0 +1,50 @@
+<svg width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Hanna Agency icon" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.75">
+      <stop offset="0" stop-color="#1B6D8E"/>
+      <stop offset="0.6" stop-color="#0B3A52"/>
+      <stop offset="1" stop-color="#041521"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBE7A6"/>
+      <stop offset="0.45" stop-color="#E1B45A"/>
+      <stop offset="0.75" stop-color="#B98632"/>
+      <stop offset="1" stop-color="#F3D58C"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCEBB3"/>
+      <stop offset="0.5" stop-color="#DDAE52"/>
+      <stop offset="1" stop-color="#A9772A"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFBF7"/>
+      <stop offset="1" stop-color="#F1DCD3"/>
+    </linearGradient>
+    <linearGradient id="rice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE09A"/>
+      <stop offset="1" stop-color="#E8962B"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dy="5"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(256 256) scale(0.74) translate(-256 -256)">
+  <!-- patli gold ring -->
+  <circle cx="256" cy="256" r="222" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <!-- gold H sutoon -->
+  <g filter="url(#soft)">
+    <rect x="136" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/>
+    <rect x="316" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/>
+  </g>
+  <!-- beech mein bottle: dhakkan, gardan, jism, label -->
+  <g filter="url(#soft)">
+    <path d="M244 192 H268 V214 C268 228 288 236 288 262 V322 A14 14 0 0 1 274 336 H238 A14 14 0 0 1 224 322 V262 C224 236 244 228 244 214 Z" fill="url(#cream)"/>
+    <rect x="240" y="172" width="32" height="18" rx="5" fill="url(#rice)"/>
+  </g>
+  <rect x="224" y="268" width="64" height="36" fill="#0E7FA6"/>
+  <path d="M224 292 C240 280 254 300 288 282" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  </g>
+</svg>
